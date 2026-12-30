@@ -1,0 +1,30 @@
+{
+  "name": "hunter-search",
+  "displayName": "Hunter Search",
+  "version": "1.0.0",
+  "description": "Web search and page reading for Claude Code. Free searches every day, no card.",
+  "author": {
+    "name": "The Hunter AI",
+    "url": "https://developer.hunterai.in"
+  },
+  "homepage": "https://developer.hunterai.in/search-api",
+  "repository": "https://github.com/HunterisLive-1/hunter-search",
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "search-api",
+    "mcp",
+    "research",
+    "india"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "API key",
+      "description": "Free, no card: sign in at https://developer.hunterai.in/login and make a key under API keys. It starts with hk_live_",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "privacyPolicyUrl": "https://developer.hunterai.in/privacy"
+}

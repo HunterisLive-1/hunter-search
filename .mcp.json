@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "search": {
+      "type": "http",
+      "url": "https://developer.hunterai.in/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+    }
+  }
+}
